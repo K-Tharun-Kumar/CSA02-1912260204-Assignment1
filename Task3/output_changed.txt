@@ -1,0 +1,2 @@
+domestic 5 units = 8000 paise
+domestic 40 units = 39000 paise

@@ -1,0 +1,4 @@
+slab units 5 0 0
+slab units 10 20 10
+domestic 5 units = 7500 paise
+domestic 40 units = 38000 paise
