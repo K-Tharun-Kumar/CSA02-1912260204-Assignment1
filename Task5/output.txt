@@ -1,0 +1,18 @@
+zero           expected=5000  actual=5000  PASS
+slab1 limit    expected=10000  actual=10000  PASS
+above slab1    expected=10800  actual=10800  PASS
+slab2 limit    expected=26000  actual=26000  PASS
+above slab2    expected=27200  actual=27200  PASS
+commercial     expected=57000  actual=57000  PASS
+peak start     expected=11000  actual=11000  PASS
+peak end       expected=10000  actual=10000  PASS
+rollover       expected=10000  actual=10000  PASS
+max units      expected=23990000  actual=23990000  PASS
+too many       expected=0 implausible consumption actual=0 implausible consumption PASS
+backwards      expected=0 current below previous actual=0 current below previous PASS
+negative       expected=0 negative reading actual=0 negative reading PASS
+over register  expected=0 reading too large actual=0 reading too large PASS
+bad hour       expected=0 bad hour actual=0 bad hour PASS
+15/15 passed; processed=15 accepted=10 rejected=5
+multi-interval expected=10800 actual=10800 PASS
+volume: accepted=1000000 total=10000000000 PASS
