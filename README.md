@@ -1,8 +1,8 @@
 # CSA02 Assignment 1 (CO1): Water billing
 Name: Tharun Kumar   Register No: 1912260204
 Repository: CSA02-1912260204-Assignment1
-GitHub link: ______
-Compiler: gcc 13.3.0 (replace with yours)
+GitHub link: https://github.com/K-Tharun-Kumar/CSA02--1912260204--Assignment1
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
 
 Build: `gcc -Wall -Wextra -std=c11 TaskN/taskN.c -o run && ./run`
 Task 4: `./run < Task4/input.txt`
