@@ -30,3 +30,4 @@ int main(void) {
         (double)(m - s) / CLOCKS_PER_SEC, (double)(e - m) / CLOCKS_PER_SEC);
     return 0;
 }
+    (void)vp; (void)vd;
