@@ -28,6 +28,5 @@ int main(void) {
     clock_t e = clock();
     printf("%d adds: integer %.3fs, double %.3fs\n", N,
         (double)(m - s) / CLOCKS_PER_SEC, (double)(e - m) / CLOCKS_PER_SEC);
-    return 0;
+    (void)vp; (void)vd; return 0;
 }
-    (void)vp; (void)vd;

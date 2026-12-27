@@ -1,0 +1,7 @@
+sizeof int=4 unsigned=4 long=8 llong=8 float=4 double=8
+INT_MAX=2147483647 UINT_MAX=4294967295 LLONG_MAX=9223372036854775807
+FLT_DIG=6 DBL_DIG=15
+100000 x Rs0.10: float=9998.556641 double=10000.0000000188 paise=1000000
+rollover units=10
+promotion: unsigned short 5-10 = -5 (promoted to int)
+10000000 adds: integer 0.008s, double 0.037s
