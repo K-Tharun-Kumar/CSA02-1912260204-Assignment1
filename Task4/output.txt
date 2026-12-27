@@ -1,0 +1,11 @@
+ID 1 units=0 fee=5000 usage=0 total=Rs 50.00
+ID 2 units=10 fee=5000 usage=5000 total=Rs 100.00
+ID 3 units=11 fee=5000 usage=5800 total=Rs 108.00
+ID 4 units=30 fee=5000 usage=21000 total=Rs 260.00
+ID 5 units=31 fee=5000 usage=22200 total=Rs 272.00
+ID 6 units=31 fee=15000 usage=42000 total=Rs 570.00
+ID 7 units=10 fee=5000 usage=5000 total=Rs 100.00
+ID 8 REJECT: current below previous
+ID 9 REJECT: negative reading
+ID 10 REJECT: reading too large
+REJECT: malformed line
